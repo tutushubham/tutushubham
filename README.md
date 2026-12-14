@@ -1,6 +1,15 @@
 ### Hi, I'm Shubham 👋
 
-Senior Android engineer (SDE 3) at MakeMyTrip, working on the shared Android platform behind the MakeMyTrip and Goibibo apps. 8+ years of building Android apps, from internships in 2018 to large-scale travel apps today.
+Senior Android engineer (SDE 3) at MakeMyTrip who builds with AI agents and LLMs. I work on the shared Android platform behind the MakeMyTrip and Goibibo apps, with 8+ years of building Android apps, from internships in 2018 to large-scale travel apps today.
+
+**Building with AI**
+- [AI Android studio](https://github.com/tutushubham/ai-factory): a multi-agent system on Claude Code that plans, builds, reviews and tests Android apps. A Director agent hands work to architect, engineer, reviewer, QA, DevOps and UX agents, with human approval gates on a GitHub project board.
+- [LifeOS](https://github.com/tutushubham/LifeOS-AI-GenAI-Hackathon): multi-agent personal assistant on Google ADK and Gemini, deployed on Cloud Run (GenAI hackathon, 2026).
+
+**Android and Kotlin Multiplatform**
+- [Android shared libraries](https://github.com/tutushubham/android-libs): 11 modular Kotlin libraries (design system, DataStore preferences, Glance widgets, haptics, testing) with Gradle convention plugins and per-module versioning.
+- [Phone Optimizer](https://github.com/tutushubham/phone-optimizer): an offline device-care app built by the AI studio, using Compose, Hilt, Navigation 3 and a Glance home-screen widget.
+- [Habit Sheet](https://github.com/tutushubham/Android-Habit-Tracker): offline-first habit tracker for Android and iOS in Kotlin Multiplatform, with two-way Google Sheets sync and a home-screen widget.
 
 **At work**
 - Split the Android app into 25+ shared libraries used by MakeMyTrip and Goibibo, with automatic versioning and Maven publishing.
@@ -8,14 +17,7 @@ Senior Android engineer (SDE 3) at MakeMyTrip, working on the shared Android pla
 - Cut APK size from 70 MB to 55 MB with R8 full mode, and cold start from 4.5 s to 1.5 s with Baseline Profiles.
 - Owned the MyBiz B2B Android app end to end.
 
-**Side projects**
-- [AI Android studio](https://github.com/tutushubham/ai-factory): a multi-agent system on Claude Code that plans, builds, reviews and tests Android apps. A Director agent hands work to architect, engineer, reviewer, QA, DevOps and UX agents, with human approval gates on a GitHub project board.
-- [Android shared libraries](https://github.com/tutushubham/android-libs): 11 modular Kotlin libraries (design system, DataStore preferences, Glance widgets, haptics, testing) with Gradle convention plugins and per-module versioning.
-- [Phone Optimizer](https://github.com/tutushubham/phone-optimizer): an offline device-care app built by the AI studio, using Compose, Hilt, Navigation 3 and a Glance home-screen widget.
-- [Habit Sheet](https://github.com/tutushubham/Android-Habit-Tracker): offline-first habit tracker for Android and iOS in Kotlin Multiplatform, with two-way Google Sheets sync and a home-screen widget.
-- [LifeOS](https://github.com/tutushubham/LifeOS-AI-GenAI-Hackathon): multi-agent personal assistant on Google ADK and Gemini, deployed on Cloud Run (GenAI hackathon, 2026).
-
-**Toolbox:** Kotlin · Jetpack Compose · Kotlin Multiplatform · Coroutines and Flow · Hilt · Gradle · CI/CD · App performance · AI agents and LLM tooling
+**Toolbox:** Kotlin · Jetpack Compose · Kotlin Multiplatform · React Native · Coroutines and Flow · Hilt · Gradle · CI/CD · App performance · AI agents · LLMs · RAG · MCP · Claude Code · Gemini and ADK · Python · TypeScript
 
 **Find me:** [Portfolio](https://tutushubham.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tutushubham/)
 
