@@ -1,13 +1,35 @@
+### Hi, I'm Shubham 👋
 
-### Hello World!! This is Shubham Bhattacharyya 👋
+Senior Android engineer (SDE 3) at MakeMyTrip, working on the shared Android platform behind the MakeMyTrip and Goibibo apps. 8+ years of building Android apps, from internships in 2018 to large-scale travel apps today.
 
-- 🔭 I’m currently working on iOS Development, Kotlin Development and Augmented Reality
-- 🌱 I’m currently learning ReactNative and Unreal Engine
-- 👯 I’m looking to collaborate on Game Development
-- 🤔 I’m looking for help with Competitive Programming
-- 💬 Ask me about C++, Java, Kotlin, Android Development, and Game Development
-- 📫 How to reach me: @tutushubham (Everywhere)
+**At work**
+- Split the Android app into 25+ shared libraries used by MakeMyTrip and Goibibo, with automatic versioning and Maven publishing.
+- Built Gradle plugins and Jenkins CI/CD that cut build time from over an hour to 10 minutes.
+- Cut APK size from 70 MB to 55 MB with R8 full mode, and cold start from 4.5 s to 1.5 s with Baseline Profiles.
+- Owned the MyBiz B2B Android app end to end.
 
-<img src="https://github-readme-stats.vercel.app/api?username=tutushubham&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=191919">
+**Side projects**
+- [AI Android studio](https://github.com/tutushubham/ai-factory): a multi-agent system on Claude Code that plans, builds, reviews and tests Android apps. A Director agent hands work to architect, engineer, reviewer, QA, DevOps and UX agents, with human approval gates on a GitHub project board.
+- [Android shared libraries](https://github.com/tutushubham/android-libs): 11 modular Kotlin libraries (design system, DataStore preferences, Glance widgets, haptics, testing) with Gradle convention plugins and per-module versioning.
+- [Phone Optimizer](https://github.com/tutushubham/phone-optimizer): an offline device-care app built by the AI studio, using Compose, Hilt, Navigation 3, Glance widgets and WorkManager.
+- [Habit Sheet](https://github.com/tutushubham/Android-Habit-Tracker): offline-first habit tracker for Android and iOS in Kotlin Multiplatform, with two-way Google Sheets sync and a home-screen widget.
+- [LifeOS](https://github.com/tutushubham/LifeOS-AI-GenAI-Hackathon): multi-agent personal assistant on Google ADK and Gemini, deployed on Cloud Run (GenAI hackathon, 2026).
 
-<a href="https://app.daily.dev/tutushubham"><img src="https://api.daily.dev/devcards/v2/cPqagDJIZHshdPxmvsvQ2.png?r=xrv&type=default" width="356" alt="Shubham Bhattacharyya's Dev Card"/></a>
+**Toolbox:** Kotlin · Jetpack Compose · Kotlin Multiplatform · Coroutines and Flow · Hilt · Gradle · CI/CD · App performance · AI agents and LLM tooling
+
+**Find me:** [Portfolio](https://tutushubham.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tutushubham/)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tutushubham&show_icons=true&hide_border=true&border_radius=12&include_all_commits=true&bg_color=0e0e0c&title_color=ff4d1c&icon_color=ff4d1c&text_color=efebe3">
+    <img alt="Shubham's GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=tutushubham&show_icons=true&hide_border=true&border_radius=12&include_all_commits=true&bg_color=efebe3&title_color=ff4d1c&icon_color=ff4d1c&text_color=0e0e0c">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tutushubham&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=0e0e0c&title_color=ff4d1c&text_color=efebe3">
+    <img alt="Most used languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tutushubham&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=efebe3&title_color=ff4d1c&text_color=0e0e0c">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://app.daily.dev/tutushubham"><img src="https://api.daily.dev/devcards/v2/cPqagDJIZHshdPxmvsvQ2.png?r=xrv&type=default" width="360" alt="Shubham Bhattacharyya's Dev Card"/></a>
+</p>
