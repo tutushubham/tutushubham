@@ -25,8 +25,8 @@ Senior Android engineer (SDE 3) at MakeMyTrip, working on the shared Android pla
     <img alt="Shubham's GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=tutushubham&show_icons=true&hide_border=true&border_radius=12&bg_color=efebe3&title_color=ff4d1c&icon_color=ff4d1c&text_color=0e0e0c">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tutushubham&exclude_repo=Django-Contacts-App,Django-Voting-App,Django-Blog-App,Python-Alien-Invasion-game,Python-Object-Detetion-with-10-lines-of-Code,Python-Scripts,Python-Socket-Programs&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=0e0e0c&title_color=ff4d1c&text_color=efebe3">
-    <img alt="Most used languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tutushubham&exclude_repo=Django-Contacts-App,Django-Voting-App,Django-Blog-App,Python-Alien-Invasion-game,Python-Object-Detetion-with-10-lines-of-Code,Python-Scripts,Python-Socket-Programs&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=efebe3&title_color=ff4d1c&text_color=0e0e0c">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tutushubham&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=0e0e0c&title_color=ff4d1c&text_color=efebe3&exclude_repo=Django-Contacts-App%2CDjango-Voting-App%2CDjango-Blog-App%2CPython-Alien-Invasion-game%2CPython-Object-Detetion-with-10-lines-of-Code%2CPython-Scripts%2CPython-Socket-Programs">
+    <img alt="Most used languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tutushubham&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=efebe3&title_color=ff4d1c&text_color=0e0e0c&exclude_repo=Django-Contacts-App%2CDjango-Voting-App%2CDjango-Blog-App%2CPython-Alien-Invasion-game%2CPython-Object-Detetion-with-10-lines-of-Code%2CPython-Scripts%2CPython-Socket-Programs">
   </picture>
 </p>
 
