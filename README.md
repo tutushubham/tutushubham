@@ -11,7 +11,7 @@ Senior Android engineer (SDE 3) at MakeMyTrip, working on the shared Android pla
 **Side projects**
 - [AI Android studio](https://github.com/tutushubham/ai-factory): a multi-agent system on Claude Code that plans, builds, reviews and tests Android apps. A Director agent hands work to architect, engineer, reviewer, QA, DevOps and UX agents, with human approval gates on a GitHub project board.
 - [Android shared libraries](https://github.com/tutushubham/android-libs): 11 modular Kotlin libraries (design system, DataStore preferences, Glance widgets, haptics, testing) with Gradle convention plugins and per-module versioning.
-- [Phone Optimizer](https://github.com/tutushubham/phone-optimizer): an offline device-care app built by the AI studio, using Compose, Hilt, Navigation 3, Glance widgets and WorkManager.
+- [Phone Optimizer](https://github.com/tutushubham/phone-optimizer): an offline device-care app built by the AI studio, using Compose, Hilt, Navigation 3 and a Glance home-screen widget.
 - [Habit Sheet](https://github.com/tutushubham/Android-Habit-Tracker): offline-first habit tracker for Android and iOS in Kotlin Multiplatform, with two-way Google Sheets sync and a home-screen widget.
 - [LifeOS](https://github.com/tutushubham/LifeOS-AI-GenAI-Hackathon): multi-agent personal assistant on Google ADK and Gemini, deployed on Cloud Run (GenAI hackathon, 2026).
 
